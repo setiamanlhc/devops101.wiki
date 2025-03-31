@@ -13,3 +13,7 @@
 [Subnet](https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)
 
 [Security Group](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)
+
+# Gitlab
+
+[Install Gitlab runner on linux](https://docs.gitlab.com/runner/install/linux-repository/)
