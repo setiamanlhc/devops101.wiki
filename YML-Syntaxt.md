@@ -1,3 +1,10 @@
+# image
+To specify specific image to use for the pipeline.
+
+```
+image: node:23-alpine
+```
+
 # only
 To specify that the job to be executed in specific branch you can specify branch name using "only".
 Build image job below can only be executed in main branch.
