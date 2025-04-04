@@ -17,3 +17,10 @@
 # Gitlab
 
 [Install Gitlab runner on linux](https://docs.gitlab.com/runner/install/linux-repository/)
+
+# Artifact
+[Job Artifacts](https://docs.gitlab.com/ee/ci/pipelines/job_artifacts.html)
+
+[artifacts keyword](https://docs.gitlab.com/ee/ci/yaml/#artifacts)
+
+[Artifact Report Types](https://docs.gitlab.com/ee/ci/yaml/artifacts_reports.html)
