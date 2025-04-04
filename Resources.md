@@ -24,3 +24,12 @@
 [artifacts keyword](https://docs.gitlab.com/ee/ci/yaml/#artifacts)
 
 [Artifact Report Types](https://docs.gitlab.com/ee/ci/yaml/artifacts_reports.html)
+
+# Doker Registry
+[GitLab's Built-In Container Registry](https://docs.gitlab.com/ee/user/packages/container_registry/)
+
+[docker build](https://docs.docker.com/engine/reference/commandline/build)
+
+[docker login](https://docs.docker.com/engine/reference/commandline/login)
+
+[docker push](https://docs.docker.com/engine/reference/commandline/push)
