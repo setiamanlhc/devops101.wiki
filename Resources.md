@@ -45,3 +45,16 @@
 [Pass environment variables](https://docs.gitlab.com/ee/ci/variables/index.html#pass-an-environment-variable-to-another-job)
 
 [Dotenv Report](https://docs.gitlab.com/ee/ci/yaml/artifacts_reports.html#artifactsreportsdotenv)
+
+# Template and Test
+
+[OWASP](https://www.synopsys.com/glossary/what-is-owasp-top-10.html)
+
+[List of available GitLab templates](https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/ci/templates)
+
+[include keyword](https://docs.gitlab.com/ee/ci/yaml/index.html#include)
+
+[Include templates](https://docs.gitlab.com/ee/ci/yaml/index.html#includetemplate)
+
+[﻿SAST](https://docs.gitlab.com/ee/user/application_security/sast/)
+
