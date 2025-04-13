@@ -33,3 +33,15 @@
 [docker login](https://docs.docker.com/engine/reference/commandline/login)
 
 [docker push](https://docs.docker.com/engine/reference/commandline/push)
+
+# Configure Dynamic Versioning
+
+[jq library](https://stedolan.github.io/jq/)
+
+[Job artifacts](https://docs.gitlab.com/ee/ci/jobs/job_artifacts.html)
+
+[dependencies keyword](https://docs.gitlab.com/ee/ci/yaml/index.html#dependencies)
+
+[Pass environment variables](https://docs.gitlab.com/ee/ci/variables/index.html#pass-an-environment-variable-to-another-job)
+
+[Dotenv Report](https://docs.gitlab.com/ee/ci/yaml/artifacts_reports.html#artifactsreportsdotenv)
